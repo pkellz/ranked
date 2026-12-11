@@ -1,0 +1,19 @@
+{
+  "name": "ranked",
+  "version": "0.1.0",
+  "description": "Recompute a season's skill rating from git history and a markdown contract.",
+  "type": "module",
+  "bin": {
+    "ranked": "./bin/ranked.js"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test src/score.test.ts",
+    "rank": "node ./bin/ranked.js"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
