@@ -11,9 +11,14 @@
   },
   "scripts": {
     "test": "node --test src/score.test.ts",
+    "check": "tsc --noEmit",
     "rank": "node ./bin/ranked.js"
   },
   "engines": {
     "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
   }
 }
