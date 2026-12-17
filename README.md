@@ -2,7 +2,7 @@
 
 Recomputes a season's skill rating from git. The rules live in a markdown contract. Which files count as a ship lives in `ranked.config.json`. Nothing in this package knows about a particular product.
 
-## Why it exists
+## Why it exists (test)
 
 I built this while launching a project. The launch list was a contract, and it was easy to spend a day on something else and still feel like the project moved. The rank is a referee over git. A match day pays only for a product commit, filled notes, or a slice that gets checked. There is no score file to edit. A match day with no ship costs SR. Commits that only touch the rank system, the session log, or work the contract calls out of scope do not count as a ship. The point was to make the next unchecked slice the thing that moved the number.
 
